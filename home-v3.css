@@ -1,0 +1,25 @@
+/* V3.0 — homepage only. The shared stylesheet remains unchanged. */
+.home-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,74px);align-items:center;padding-top:76px;padding-bottom:76px}
+.home-hero h1{font-size:clamp(56px,8vw,110px);line-height:1.02;margin:24px 0 20px}
+.home-hero .hero-subtitle{font-size:clamp(25px,3.1vw,39px)}
+.home-hero .hero-intro{max-width:540px}
+.home-portrait,.home-performance figure{margin:0}
+.home-portrait img,.home-performance img{width:100%;height:auto;display:block;background:#ddd9d0}
+.home-portrait figcaption,.home-performance figcaption{display:flex;justify-content:space-between;gap:10px;font-size:9px;letter-spacing:.14em;color:var(--muted);border-top:1px solid var(--line);margin-top:12px;padding-top:9px}
+.home-section-lead{font:normal 21px/1.5 Georgia,serif;color:var(--body);max-width:390px}
+.home-degree{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.home-degree strong{font-size:14px;color:var(--ink);font-weight:600}
+.home-degree p{margin:5px 0 0;font-size:13px}
+.home-year{color:var(--sage);font:normal 20px Georgia,serif}
+.home-performance{display:grid;grid-template-columns:minmax(0, .8fr) minmax(0,1.2fr);gap:clamp(30px,7vw,100px);align-items:center}
+.home-performance figure{max-width:380px}
+.home-ongoing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:42px;margin-top:38px}
+.home-ongoing{border-top:2px solid var(--sage);padding:25px 0 10px;display:flex;flex-direction:column;align-items:flex-start}
+.home-ongoing h3{font:normal clamp(30px,4vw,44px) Georgia,serif;margin:10px 0}
+.home-ongoing p:not(.work-label){font-size:15px;color:var(--body);max-width:470px}
+.home-ongoing .home-role{font-size:12px!important;color:var(--sage)!important;font-weight:600}
+.home-ongoing .text-link{margin-top:auto}
+.home-all{margin:25px 0 0}
+.contact-section .text-link{color:var(--white)}
+@media(max-width:850px){.home-hero{grid-template-columns:1fr 0.8fr;gap:28px}.home-hero h1{font-size:clamp(45px,7vw,68px)}.home-hero .hero-subtitle{font-size:26px}.home-hero .hero-actions{gap:15px}.home-hero .button{gap:12px}}
+@media(max-width:650px){.home-hero,.home-performance,.home-ongoing-grid{grid-template-columns:1fr}.home-hero{padding-top:48px;padding-bottom:42px;gap:32px}.home-hero h1{font-size:clamp(56px,14vw,84px)}.home-portrait{max-width:420px}.home-performance figure{max-width:340px}.home-ongoing-grid{gap:30px}.home-portrait figcaption{font-size:8px}}
